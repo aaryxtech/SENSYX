@@ -23,21 +23,30 @@ export const SonnixxLogoMark: React.FC<{ className?: string }> = ({ className = 
 
 export const PixelFlag: React.FC<{ className?: string }> = ({ className = 'w-10 h-11' }) => (
   <svg viewBox="0 0 36 40" className={className} aria-hidden="true" shapeRendering="crispEdges">
-    {/* Pole & base */}
+    {/* Pole & base (anchored) */}
     <rect x="4" y="34" width="10" height="3" fill="#2A2623" />
     <rect x="7" y="4" width="3" height="32" fill="#2A2623" />
     {/* Waving pixel flag */}
-    <rect x="10" y="6" width="8" height="4" fill="#F38D2C" />
-    <rect x="18" y="8" width="9" height="4" fill="#EF5A37" />
-    <rect x="10" y="10" width="14" height="4" fill="#F6812C" />
-    <rect x="10" y="14" width="12" height="4" fill="#FBB935" />
-    <rect x="22" y="12" width="7" height="4" fill="#ED5335" />
-    <rect x="20" y="16" width="7" height="2" fill="#EF6438" />
+    <g className="snx-flag-hero">
+      <rect x="10" y="6" width="8" height="4" fill="#F38D2C" />
+      <rect x="10" y="10" width="14" height="4" fill="#F6812C" />
+      <rect x="10" y="14" width="12" height="4" fill="#FBB935" />
+      <g className="snx-flag-hero-tip">
+        <rect x="18" y="8" width="9" height="4" fill="#EF5A37" />
+        <rect x="22" y="12" width="7" height="4" fill="#ED5335" />
+        <rect x="20" y="16" width="7" height="2" fill="#EF6438" />
+      </g>
+    </g>
   </svg>
 );
 
 export const PixelBalloon: React.FC<{ className?: string }> = ({ className = 'w-28 h-36' }) => (
-  <svg viewBox="0 0 40 52" className={className} aria-hidden="true" shapeRendering="crispEdges">
+  <svg
+    viewBox="0 0 40 52"
+    className={`${className} snx-balloon-float`}
+    aria-hidden="true"
+    shapeRendering="crispEdges"
+  >
     {/* Top cap */}
     <rect x="14" y="2" width="12" height="3" fill="#F37B2D" />
     <rect x="17" y="2" width="6" height="3" fill="#F9C137" />
@@ -54,7 +63,7 @@ export const PixelBalloon: React.FC<{ className?: string }> = ({ className = 'w-
     <rect x="25" y="9" width="5" height="9" fill="#F26C31" />
     <rect x="30" y="9" width="5" height="9" fill="#E64632" />
     {/* Highlight pixels */}
-    <rect x="16" y="11" width="3" height="5" fill="#FFE066" />
+    <rect x="16" y="11" width="3" height="5" fill="#FFE066" className="snx-balloon-glow" />
     {/* Row 4 */}
     <rect x="7" y="18" width="5" height="6" fill="#EB4F34" />
     <rect x="12" y="18" width="5" height="6" fill="#F6832C" />
@@ -67,6 +76,8 @@ export const PixelBalloon: React.FC<{ className?: string }> = ({ className = 'w-
     <rect x="25" y="24" width="5" height="4" fill="#DF4230" />
     <rect x="13" y="28" width="14" height="3" fill="#EC5736" />
     <rect x="17" y="28" width="6" height="3" fill="#F8A82F" />
+    {/* Little glowing burner flame */}
+    <rect x="18" y="32" width="4" height="3" fill="#FFCE45" className="snx-balloon-glow" />
     {/* Ropes */}
     <rect x="15" y="31" width="2" height="6" fill="#5A3928" />
     <rect x="23" y="31" width="2" height="6" fill="#5A3928" />
@@ -83,29 +94,35 @@ export const PixelBalloon: React.FC<{ className?: string }> = ({ className = 'w-
 
 export const PixelCatOnBlocks: React.FC<{ className?: string }> = ({ className = 'w-48 h-24' }) => (
   <svg viewBox="0 0 180 86" className={className} aria-hidden="true" shapeRendering="crispEdges">
-    {/* Pixel Cat */}
-    {/* Ears */}
-    <rect x="34" y="14" width="5" height="6" fill="#24211E" />
-    <rect x="46" y="14" width="5" height="6" fill="#24211E" />
-    {/* Head */}
-    <rect x="31" y="20" width="23" height="14" fill="#24211E" />
-    {/* Little glowing eyes */}
-    <rect x="34" y="24" width="3" height="3" fill="#FBC436" />
-    <rect x="43" y="24" width="3" height="3" fill="#FBC436" />
-    {/* Nose */}
-    <rect x="39" y="28" width="2" height="2" fill="#F06B3A" />
-    {/* Body */}
-    <rect x="36" y="34" width="18" height="14" fill="#24211E" />
-    <rect x="30" y="39" width="6" height="9" fill="#24211E" />
-    {/* Curling tail */}
-    <rect x="54" y="42" width="10" height="5" fill="#24211E" />
-    <rect x="61" y="36" width="5" height="8" fill="#24211E" />
-    <rect x="58" y="32" width="5" height="5" fill="#24211E" />
-    {/* Paws */}
-    <rect x="28" y="45" width="4" height="3" fill="#24211E" />
-    <rect x="48" y="46" width="6" height="2" fill="#24211E" />
+    {/* Animated Pixel Cat */}
+    <g className="snx-cat-breathe">
+      {/* Curling tail (animated wag) */}
+      <g className="snx-cat-tail">
+        <rect x="54" y="42" width="10" height="5" fill="#24211E" />
+        <rect x="61" y="36" width="5" height="8" fill="#24211E" />
+        <rect x="58" y="32" width="5" height="5" fill="#24211E" />
+      </g>
+      {/* Ears */}
+      <rect x="34" y="14" width="5" height="6" fill="#24211E" />
+      <rect x="46" y="14" width="5" height="6" fill="#24211E" />
+      {/* Head */}
+      <rect x="31" y="20" width="23" height="14" fill="#24211E" />
+      {/* Little glowing eyes (animated blink) */}
+      <g className="snx-cat-blink">
+        <rect x="34" y="24" width="3" height="3" fill="#FBC436" />
+        <rect x="43" y="24" width="3" height="3" fill="#FBC436" />
+      </g>
+      {/* Nose */}
+      <rect x="39" y="28" width="2" height="2" fill="#F06B3A" />
+      {/* Body */}
+      <rect x="36" y="34" width="18" height="14" fill="#24211E" />
+      <rect x="30" y="39" width="6" height="9" fill="#24211E" />
+      {/* Paws */}
+      <rect x="28" y="45" width="4" height="3" fill="#24211E" />
+      <rect x="48" y="46" width="6" height="2" fill="#24211E" />
+    </g>
 
-    {/* Yellow/Orange Stepped Blocks */}
+    {/* Yellow/Orange Stepped Blocks (anchored flush on divider) */}
     <rect x="0" y="48" width="76" height="18" fill="#FBB931" />
     <rect x="0" y="66" width="90" height="20" fill="#F5A62B" />
     <rect x="76" y="54" width="78" height="32" fill="#EF6438" />
@@ -142,8 +159,10 @@ export const HorizonCastleRight: React.FC<{ className?: string }> = ({ className
     {/* Blue Pixel Castle */}
     {/* Flag */}
     <rect x="116" y="8" width="3" height="20" fill="#2D3338" />
-    <rect x="119" y="10" width="10" height="5" fill="#EF5A37" />
-    <rect x="122" y="15" width="9" height="4" fill="#F78F2E" />
+    <g className="snx-flag-castle">
+      <rect x="119" y="10" width="10" height="5" fill="#EF5A37" />
+      <rect x="122" y="15" width="9" height="4" fill="#F78F2E" />
+    </g>
     {/* Upper tower */}
     <rect x="104" y="28" width="6" height="6" fill="#469CE3" />
     <rect x="114" y="28" width="8" height="6" fill="#469CE3" />

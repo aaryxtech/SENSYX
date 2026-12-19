@@ -112,3 +112,139 @@ html[data-focus-strong="true"] :focus-visible {
 .snx-heading-font {
   font-family: var(--font-display);
 }
+
+/* Homepage Pixel Art Animations (automatically paused when Reduced Motion is enabled) */
+@keyframes snx-balloon-float {
+  0%, 100% {
+    transform: translateY(0px) rotate(-1.5deg);
+  }
+  25% {
+    transform: translateY(-9px) rotate(1.2deg);
+  }
+  50% {
+    transform: translateY(-14px) rotate(2deg);
+  }
+  75% {
+    transform: translateY(-6px) rotate(-0.8deg);
+  }
+}
+
+@keyframes snx-balloon-glow {
+  0%, 100% {
+    opacity: 0.9;
+  }
+  50% {
+    opacity: 0.45;
+  }
+}
+
+@keyframes snx-cat-tail {
+  0%, 100% {
+    transform: rotate(0deg);
+  }
+  30% {
+    transform: rotate(-10deg);
+  }
+  60% {
+    transform: rotate(7deg);
+  }
+}
+
+@keyframes snx-cat-blink {
+  0%, 44%, 48%, 92%, 96%, 100% {
+    transform: scaleY(1);
+  }
+  46%, 94% {
+    transform: scaleY(0.15);
+  }
+}
+
+@keyframes snx-cat-breathe {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-1.2px);
+  }
+}
+
+.snx-balloon-float {
+  animation: snx-balloon-float 5.6s ease-in-out infinite;
+  transform-origin: center center;
+  will-change: transform;
+}
+
+.snx-balloon-glow {
+  animation: snx-balloon-glow 1.9s ease-in-out infinite;
+}
+
+.snx-cat-tail {
+  animation: snx-cat-tail 2.8s ease-in-out infinite;
+  transform-origin: 54px 44px;
+}
+
+.snx-cat-blink {
+  animation: snx-cat-blink 5.2s ease-in-out infinite;
+  transform-origin: 40px 25.5px;
+}
+
+.snx-cat-breathe {
+  animation: snx-cat-breathe 3.4s ease-in-out infinite;
+  transform-origin: 42px 48px;
+}
+
+@keyframes snx-flag-wave {
+  0%, 100% {
+    transform: skewY(0deg) scaleX(1);
+  }
+  25% {
+    transform: skewY(-5deg) scaleX(0.95);
+  }
+  50% {
+    transform: skewY(4deg) scaleX(1.03);
+  }
+  75% {
+    transform: skewY(-3deg) scaleX(0.97);
+  }
+}
+
+@keyframes snx-flag-tip {
+  0%, 100% {
+    transform: translateY(0px) skewY(0deg);
+  }
+  30% {
+    transform: translateY(-1.8px) skewY(-8deg);
+  }
+  65% {
+    transform: translateY(1.6px) skewY(7deg);
+  }
+}
+
+.snx-flag-hero {
+  animation: snx-flag-wave 1.8s ease-in-out infinite;
+  transform-origin: 10px 12px;
+}
+
+.snx-flag-hero-tip {
+  animation: snx-flag-tip 1.4s ease-in-out infinite;
+  transform-origin: 18px 12px;
+}
+
+.snx-flag-castle {
+  animation: snx-flag-wave 2.1s ease-in-out infinite;
+  transform-origin: 119px 14px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .snx-balloon-float,
+  .snx-balloon-glow,
+  .snx-cat-tail,
+  .snx-cat-blink,
+  .snx-cat-breathe,
+  .snx-flag-hero,
+  .snx-flag-hero-tip,
+  .snx-flag-castle {
+    animation: none !important;
+  }
+}
+
