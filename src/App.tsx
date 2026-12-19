@@ -122,14 +122,14 @@ const AppShell: React.FC = () => {
             onClick={() => navigate('home')}
             className="flex items-center gap-3 px-5 sm:px-8 lg:px-12 xl:px-16 border-r cursor-pointer hover:opacity-85 transition-opacity shrink-0"
             style={{ borderColor: 'var(--snx-divider)' }}
-            aria-label="SONNIXX home"
+            aria-label="SENSYX home"
           >
             <SonnixxLogoMark className="w-8 h-8" />
             <span
               className="snx-heading-font text-[19px] sm:text-[21px] font-extrabold tracking-[0.02em] uppercase"
               style={{ color: 'var(--snx-text)' }}
             >
-              SONNIXX
+              SENSYX
             </span>
           </button>
 
@@ -155,7 +155,7 @@ const AppShell: React.FC = () => {
 
       {/* SLIDE-OVER NAVIGATION DRAWER (all 14 modules) */}
       {menuOpen && (
-        <div className="fixed inset-0 z-50 flex justify-end" role="dialog" aria-modal="true" aria-label="SONNIXX navigation">
+        <div className="fixed inset-0 z-50 flex justify-end" role="dialog" aria-modal="true" aria-label="SENSYX navigation">
           <div
             className="fixed inset-0 bg-black/35 backdrop-blur-[1px]"
             onClick={() => setMenuOpen(false)}
@@ -171,7 +171,7 @@ const AppShell: React.FC = () => {
             <div className="flex items-center justify-between pb-4 border-b" style={{ borderColor: 'var(--snx-divider)' }}>
               <div className="flex items-center gap-2.5">
                 <SonnixxLogoMark className="w-7 h-7" />
-                <span className="snx-heading-font font-extrabold text-lg uppercase">SONNIXX</span>
+                <span className="snx-heading-font font-extrabold text-lg uppercase">SENSYX</span>
               </div>
               <button
                 type="button"
@@ -263,7 +263,7 @@ const AppShell: React.FC = () => {
                   className="snx-heading-font text-xl font-extrabold uppercase tracking-[0.02em]"
                   style={{ color: 'var(--snx-text)' }}
                 >
-                  SONNIXX
+                  SENSYX
                 </span>
               </button>
               <p className="text-sm leading-relaxed max-w-[230px]" style={{ color: 'var(--snx-text-soft)' }}>
@@ -322,11 +322,11 @@ const AppShell: React.FC = () => {
               <div className="flex items-center gap-2 pr-3 sm:pr-4 border-r" style={{ borderColor: 'var(--snx-divider)' }}>
                 <SonnixxLogoMark className="w-6 h-6" />
                 <span className="snx-heading-font text-base font-extrabold uppercase tracking-[0.02em]">
-                  SONNIXX
+                  SENSYX
                 </span>
               </div>
               <span className="text-xs sm:text-sm" style={{ color: 'var(--snx-text-soft)' }}>
-                © 2026 SONNIXX. All rights reserved.
+                © 2026 SENSYX. All rights reserved.
               </span>
             </div>
             <PixelSparkle className="w-6 h-6 shrink-0" />

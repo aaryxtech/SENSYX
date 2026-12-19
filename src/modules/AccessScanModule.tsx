@@ -134,7 +134,7 @@ export const AccessScanModule: React.FC<{ onNavigate: NavigateFn }> = ({ onNavig
   };
 
   const reportText = [
-    `SONNIXX Access Scan Report`,
+    `SENSYX Access Scan Report`,
     `Target: ${scannedTarget}`,
     `Automated issues found: ${issues.length}`,
     `Note: Automated scanning detects common issues but does not guarantee full WCAG compliance.`,
@@ -257,7 +257,7 @@ export const AccessScanModule: React.FC<{ onNavigate: NavigateFn }> = ({ onNavig
                   Target: {scannedTarget} · {issues.length} automated issue{issues.length !== 1 ? 's' : ''} detected
                 </p>
               </div>
-              {issues.length > 0 && <OutputActions text={reportText} filename="sonnixx-access-scan-report.txt" />}
+              {issues.length > 0 && <OutputActions text={reportText} filename="sensyx-access-scan-report.txt" />}
             </div>
 
             {summary && (

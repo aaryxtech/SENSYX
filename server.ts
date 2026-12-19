@@ -201,7 +201,7 @@ async function safeFetchHtml(initialUrl: string): Promise<{ finalUrl: string; ht
         redirect: 'manual',
         signal: controller.signal,
         headers: {
-          'User-Agent': 'SONNIXX-Accessibility-Reader/1.0',
+          'User-Agent': 'SENSYX-Accessibility-Reader/1.0',
           Accept: 'text/html,text/plain;q=0.9,*/*;q=0.1',
         },
       });
@@ -294,8 +294,8 @@ async function callOpenRouter(body: Record<string, unknown>, timeoutMs = 45_000)
       headers: {
         Authorization: `Bearer ${apiKey}`,
         'Content-Type': 'application/json',
-        'HTTP-Referer': process.env.APP_URL || 'https://sonnixx.app',
-        'X-Title': 'SONNIXX Accessibility Platform',
+        'HTTP-Referer': process.env.APP_URL || 'https://sensyx.app',
+        'X-Title': 'SENSYX Accessibility Platform',
       },
       body: JSON.stringify(body),
     });
@@ -427,7 +427,7 @@ async function startServer() {
     });
   });
 
-  // 2. Unified single server-side AI endpoint for ALL 14 SONNIXX modules
+  // 2. Unified single server-side AI endpoint for ALL 14 SENSYX modules
   app.post('/api/openrouter', rateLimitMiddleware, async (req: Request, res: Response) => {
     try {
       const {
@@ -882,11 +882,11 @@ async function startServer() {
   }
 
   app.listen(PORT, '0.0.0.0', () => {
-    console.log(`SONNIXX server listening on http://localhost:${PORT}`);
+    console.log(`SENSYX server listening on http://localhost:${PORT}`);
   });
 }
 
 startServer().catch((err) => {
-  console.error('Failed to start SONNIXX server:', err);
+  console.error('Failed to start SENSYX server:', err);
   process.exit(1);
 });

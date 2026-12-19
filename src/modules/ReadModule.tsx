@@ -138,7 +138,7 @@ export const ReadModule: React.FC<{ onNavigate: NavigateFn }> = ({ onNavigate })
       const res = await runAITask({
         task: 'text',
         systemPrompt:
-          'You are SONNIXX Read, an accessible reading assistant. Preserve key facts accurately and use clear, easy-to-scan formatting.',
+          'You are SENSYX Read, an accessible reading assistant. Preserve key facts accurately and use clear, easy-to-scan formatting.',
         prompt:
           mode === 'simplify'
             ? `Rewrite the following text in simpler, shorter sentences for easier reading without losing important meaning:\n\n${snippet}`
@@ -372,7 +372,7 @@ export const ReadModule: React.FC<{ onNavigate: NavigateFn }> = ({ onNavigate })
           <Panel className="space-y-3">
             <div className="flex flex-wrap items-center justify-between gap-2">
               <h2 className="snx-heading-font text-lg font-bold">AI Reading Companion</h2>
-              <OutputActions text={aiResult} filename="sonnixx-read-output.txt" />
+              <OutputActions text={aiResult} filename="sensyx-read-output.txt" />
             </div>
             <div
               className="rounded-lg border p-4 text-sm whitespace-pre-wrap leading-relaxed"

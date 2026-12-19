@@ -58,7 +58,7 @@ export const WebModule: React.FC<{ onNavigate: NavigateFn }> = ({ onNavigate }) 
             : `Translate the main readable text of this webpage into ${langLabel}, preserving headings and paragraphs:\n\n${page.text.slice(0, 12000)}`;
       const res = await runAITask({
         task: mode === 'translate' ? 'translate' : 'text',
-        systemPrompt: 'You are SONNIXX Web, an accessible webpage reader.',
+        systemPrompt: 'You are SENSYX Web, an accessible webpage reader.',
         prompt,
       });
       setAiText(res.text);
@@ -134,7 +134,7 @@ export const WebModule: React.FC<{ onNavigate: NavigateFn }> = ({ onNavigate }) 
               </div>
               <OutputActions
                 text={aiText || page.text}
-                filename="sonnixx-web-reader.txt"
+                filename="sensyx-web-reader.txt"
                 onSpeak={() =>
                   speakText({
                     text: (aiText || page.text).slice(0, 6000),

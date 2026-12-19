@@ -150,8 +150,8 @@ async function callOpenRouter(body: Record<string, unknown>, timeoutMs = 45_000)
       headers: {
         Authorization: `Bearer ${apiKey}`,
         'Content-Type': 'application/json',
-        'HTTP-Referer': process.env.APP_URL || 'https://sonnixx.app',
-        'X-Title': 'SONNIXX Accessibility Platform',
+        'HTTP-Referer': process.env.APP_URL || 'https://sensyx.app',
+        'X-Title': 'SENSYX Accessibility Platform',
       },
       body: JSON.stringify(body),
     });

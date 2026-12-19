@@ -113,7 +113,7 @@ export const SpeakModule: React.FC<{ onNavigate: NavigateFn }> = ({ onNavigate }
         setInfo(res.error || 'Downloadable audio export is unavailable from the active model. Use Play for instant browser Read Aloud.');
         return;
       }
-      downloadBase64File('sonnixx-speech.wav', res.audioBase64, res.mimeType || 'audio/wav');
+      downloadBase64File('sensyx-speech.wav', res.audioBase64, res.mimeType || 'audio/wav');
       setInfo('Audio file generated and downloaded.');
     } catch (err) {
       setError(err instanceof Error ? err.message : 'Unable to export audio.');

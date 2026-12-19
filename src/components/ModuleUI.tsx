@@ -152,7 +152,7 @@ export const OutputActions: React.FC<{
   onSpeak?: () => void;
   onStop?: () => void;
   isSpeaking?: boolean;
-}> = ({ text, filename = 'sonnixx-output.txt', onSpeak, onStop, isSpeaking }) => {
+}> = ({ text, filename = 'sensyx-output.txt', onSpeak, onStop, isSpeaking }) => {
   const [copied, setCopied] = React.useState(false);
 
   const handleCopy = async () => {

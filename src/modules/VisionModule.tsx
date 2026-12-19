@@ -123,7 +123,7 @@ export const VisionModule: React.FC<{ onNavigate: NavigateFn }> = ({ onNavigate 
       const res = await runAITask({
         task: 'vision',
         systemPrompt:
-          'You are SONNIXX Vision, an accessibility image understanding assistant. Be accurate, clear, structured, and never fabricate details that are not visible.',
+          'You are SENSYX Vision, an accessibility image understanding assistant. Be accurate, clear, structured, and never fabricate details that are not visible.',
         prompt,
         images: [imageUrl],
         signal: controller.signal,
@@ -303,7 +303,7 @@ export const VisionModule: React.FC<{ onNavigate: NavigateFn }> = ({ onNavigate 
             {result && (
               <OutputActions
                 text={result}
-                filename={`sonnixx-vision-${mode}.txt`}
+                filename={`sensyx-vision-${mode}.txt`}
                 onSpeak={handleReadAloud}
                 onStop={handleStop}
                 isSpeaking={isSpeaking}

@@ -56,7 +56,7 @@ export const LinguaModule: React.FC<{ onNavigate: NavigateFn }> = ({ onNavigate 
 
       const res = await runAITask({
         task: 'translate',
-        systemPrompt: 'You are SONNIXX Lingua, a multilingual accessibility translator. Be accurate, respectful, and preserve structure.',
+        systemPrompt: 'You are SENSYX Lingua, a multilingual accessibility translator. Be accurate, respectful, and preserve structure.',
         prompt: `${instructions}\n\n${content}`,
       });
       setOutputText(res.text);
@@ -277,7 +277,7 @@ export const LinguaModule: React.FC<{ onNavigate: NavigateFn }> = ({ onNavigate 
                 {outputText && (
                   <OutputActions
                     text={outputText}
-                    filename="sonnixx-translation.txt"
+                    filename="sensyx-translation.txt"
                     onSpeak={() =>
                       speakText({
                         text: outputText,

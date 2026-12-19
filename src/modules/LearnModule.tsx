@@ -82,7 +82,7 @@ export const LearnModule: React.FC<{ onNavigate: NavigateFn }> = ({ onNavigate }
     try {
       const res = await runAITask({
         task: 'text',
-        systemPrompt: 'You are SONNIXX Learn, an accessible study companion for visual and hearing accessibility.',
+        systemPrompt: 'You are SENSYX Learn, an accessible study companion for visual and hearing accessibility.',
         prompt: prompts[task],
       });
       setResult(res.text);
@@ -196,7 +196,7 @@ export const LearnModule: React.FC<{ onNavigate: NavigateFn }> = ({ onNavigate }
               {result && (
                 <OutputActions
                   text={result}
-                  filename="sonnixx-learn-notes.txt"
+                  filename="sensyx-learn-notes.txt"
                   onSpeak={() =>
                     speakText({
                       text: result,

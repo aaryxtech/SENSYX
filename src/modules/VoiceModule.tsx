@@ -111,7 +111,7 @@ export const VoiceModule: React.FC<{ onNavigate: NavigateFn }> = ({ onNavigate }
       const res = await runAITask({
         task: 'text',
         systemPrompt:
-          'You are SONNIXX Voice, an optional speech-to-text communication and lookup tool. Respond concisely, clearly, and politely in plain language.',
+          'You are SENSYX Voice, an optional speech-to-text communication and lookup tool. Respond concisely, clearly, and politely in plain language.',
         prompt: transcript.trim(),
       });
       setResponse(res.text);
@@ -252,7 +252,7 @@ export const VoiceModule: React.FC<{ onNavigate: NavigateFn }> = ({ onNavigate }
               <div className="flex flex-wrap gap-2">
                 <OutputActions
                   text={response}
-                  filename="sonnixx-voice-response.txt"
+                  filename="sensyx-voice-response.txt"
                   onSpeak={playResponse}
                   onStop={() => {
                     stopSpeaking();

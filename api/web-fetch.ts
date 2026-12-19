@@ -123,7 +123,7 @@ async function safeFetchHtml(initialUrl: string): Promise<{ finalUrl: string; ht
         redirect: 'manual',
         signal: controller.signal,
         headers: {
-          'User-Agent': 'SONNIXX-Accessibility-Reader/1.0',
+          'User-Agent': 'SENSYX-Accessibility-Reader/1.0',
           Accept: 'text/html,text/plain;q=0.9,*/*;q=0.1',
         },
       });

@@ -114,7 +114,7 @@ export const SceneModule: React.FC<{ onNavigate: NavigateFn }> = ({ onNavigate }
       const res = await runAITask({
         task: 'vision',
         systemPrompt:
-          'You are SONNIXX Scene. Describe only what is visibly present in this single still image. Do not give safety guarantees for walking or obstacle avoidance.',
+          'You are SENSYX Scene. Describe only what is visibly present in this single still image. Do not give safety guarantees for walking or obstacle avoidance.',
         prompt: customQ?.trim() ? `Answer based on this captured photo: ${customQ.trim()}` : prompts[mode],
         images: [targetImg],
       });
@@ -242,7 +242,7 @@ export const SceneModule: React.FC<{ onNavigate: NavigateFn }> = ({ onNavigate }
             {result && (
               <OutputActions
                 text={result}
-                filename="sonnixx-scene.txt"
+                filename="sensyx-scene.txt"
                 onSpeak={() =>
                   speakText({
                     text: result,

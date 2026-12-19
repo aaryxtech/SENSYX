@@ -340,7 +340,7 @@ export const StudioModule: React.FC<{ onNavigate: NavigateFn }> = ({ onNavigate 
               <h2 className="snx-heading-font text-lg font-bold">Transformation output</h2>
               <OutputActions
                 text={result}
-                filename="sonnixx-studio-output.txt"
+                filename="sensyx-studio-output.txt"
                 onSpeak={() =>
                   speakText({
                     text: result,

@@ -61,7 +61,7 @@ export const ControlsModule: React.FC<{ onNavigate: NavigateFn }> = ({ onNavigat
               <div className="grid grid-cols-2 gap-2.5">
                 {(
                   [
-                    ['cream', 'SONNIXX Cream'],
+                    ['cream', 'SENSYX Cream'],
                     ['high', 'High Contrast Light'],
                     ['dark', 'Dark Mode'],
                     ['yellow-black', 'Yellow on Black'],

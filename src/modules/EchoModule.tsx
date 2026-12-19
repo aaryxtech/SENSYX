@@ -326,7 +326,7 @@ export const EchoModule: React.FC<{ onNavigate: NavigateFn }> = ({ onNavigate })
               {(lines.length > 0 || fileTranscript) && (
                 <div className="flex flex-wrap gap-2">
                   {lines.length > 0 && (
-                    <OutputActions text={fullLiveTranscript} filename="sonnixx-echo-transcript.txt" />
+                    <OutputActions text={fullLiveTranscript} filename="sensyx-echo-transcript.txt" />
                   )}
                   <SecondaryButton
                     onClick={() => {
@@ -413,7 +413,7 @@ export const EchoModule: React.FC<{ onNavigate: NavigateFn }> = ({ onNavigate })
           {fileTranscript && (
             <div className="space-y-3">
               <div className="flex flex-wrap justify-end gap-2">
-                <OutputActions text={fileTranscript} filename="sonnixx-audio-transcript.txt" />
+                <OutputActions text={fileTranscript} filename="sensyx-audio-transcript.txt" />
                 <SecondaryButton
                   onClick={() => {
                     setFileTranscript('');
